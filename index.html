@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESSENCE — Premium Parfumeriya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <script>(function(){try{if(localStorage.getItem('essence-theme')==='dark'){document.body.classList.add('dark-theme');}}catch(e){}})();</script>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">ESSENCE</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Bosh sahifa</a></li>
+        <li><a href="#products">Mahsulotlar</a></li>
+        <li><a href="#collections">Kolleksiyalar</a></li>
+        <li><a href="#about">Biz haqimizda</a></li>
+        <li><a href="#contact">Aloqa</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn search-btn" aria-label="Qidirish">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" id="cartBtn" aria-label="Savat">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="icon-btn account-btn" id="accountBtn" aria-label="Hisobim">
+          <svg class="icon-user" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span class="account-avatar" id="accountAvatar" hidden></span>
+        </button>
+        <button class="icon-btn theme-toggle" id="themeToggle" aria-label="Qorong'u rejim">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menyu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Carousel -->
+  <section class="hero" id="home">
+    <div class="carousel" id="carousel">
+      <div class="carousel-track" id="carouselTrack">
+        <div class="carousel-slide active">
+          <div class="slide-bg" data-fallback-bg="linear-gradient(160deg,#ffd6e5,#f6b8cf)" style="background-image: url('https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=1920&q=85')"></div>
+          <div class="slide-overlay"></div>
+          <div class="slide-content">
+            <span class="slide-tag">Yangi kolleksiya</span>
+            <h1>Atirning <em>sehrli</em> dunyosi</h1>
+            <p>Fransiyadan kelgan eng noyob va hashamatli xushbo'y hidlar</p>
+            <a href="#products" class="btn btn-primary">Hozir xarid qiling</a>
+          </div>
+        </div>
+        <div class="carousel-slide">
+          <div class="slide-bg" data-fallback-bg="linear-gradient(160deg,#ffe3c2,#ffcfa3)" style="background-image: url('https://images.unsplash.com/photo-1543422655-ac1c6ca993ed?auto=format&fit=crop&w=1920&q=85')"></div>
+          <div class="slide-overlay"></div>
+          <div class="slide-content">
+            <span class="slide-tag">Chegirma -30%</span>
+            <h1>Yozgi <em>aromasi</em></h1>
+            <p>Yengil, yangilovchi va unutilmas hidlar to'plami</p>
+            <a href="#products" class="btn btn-primary">Ko'rish</a>
+          </div>
+        </div>
+        <div class="carousel-slide">
+          <div class="slide-bg" data-fallback-bg="linear-gradient(160deg,#dce7ff,#b9cdfa)" style="background-image: url('https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=1920&q=85')"></div>
+          <div class="slide-overlay"></div>
+          <div class="slide-content">
+            <span class="slide-tag">Premium</span>
+            <h1>Erkaklar uchun <em>klassika</em></h1>
+            <p>Kuchli, jasur va zamonaviy erkak atirlari</p>
+            <a href="#products" class="btn btn-primary">Tanlash</a>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-btn prev" id="prevBtn" aria-label="Oldingi">‹</button>
+      <button class="carousel-btn next" id="nextBtn" aria-label="Keyingi">›</button>
+      <div class="carousel-dots" id="carouselDots"></div>
+    </div>
+  </section>
+
+  <!-- Features strip -->
+  <section class="features">
+    <div class="container">
+      <div class="feature">
+        <div class="feature-icon">🚚</div>
+        <h4>Bepul yetkazib berish</h4>
+        <p>500 000 so'mdan yuqori</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">✦</div>
+        <h4>100% original</h4>
+        <p>Kafolatlangan mahsulotlar</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🎁</div>
+        <h4>Sovg'a qadoqlash</h4>
+        <p>Bepul chiroyli qadoq</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">↩</div>
+        <h4>14 kun qaytarish</h4>
+        <p>Muammosiz qaytarish</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Eng mashhur</span>
+        <h2>Mahsulotlarimiz</h2>
+        <p>Har bir hid — bu bir hikoya. O'zingizga mosini tanlang.</p>
+      </div>
+      <div class="filter-tabs">
+        <button class="filter-tab active" data-filter="all">Hammasi</button>
+        <button class="filter-tab" data-filter="women">Ayollar</button>
+        <button class="filter-tab" data-filter="men">Erkaklar</button>
+        <button class="filter-tab" data-filter="unisex">Uniseks</button>
+      </div>
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Collections -->
+  <section class="collections" id="collections">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Kolleksiyalar</span>
+        <h2>Maxsus to'plamlar</h2>
+      </div>
+      <div class="collections-grid">
+        <div class="collection-card">
+          <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=700&q=85" alt="Yoz kolleksiyasi" loading="lazy" referrerpolicy="no-referrer" onerror="imgError(this)">
+          <div class="collection-overlay">
+            <h3>Yoz kolleksiyasi</h3>
+            <p>24 ta mahsulot</p>
+            <a href="#products" class="btn btn-outline">Ko'rish →</a>
+          </div>
+        </div>
+        <div class="collection-card">
+          <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=700&q=85" alt="Qish kolleksiyasi" loading="lazy" referrerpolicy="no-referrer" onerror="imgError(this)">
+          <div class="collection-overlay">
+            <h3>Qish kolleksiyasi</h3>
+            <p>18 ta mahsulot</p>
+            <a href="#products" class="btn btn-outline">Ko'rish →</a>
+          </div>
+        </div>
+        <div class="collection-card">
+          <img src="https://images.unsplash.com/photo-1563170351-be82bc888aa4?auto=format&fit=crop&w=700&q=85" alt="Premium kolleksiya" loading="lazy" referrerpolicy="no-referrer" onerror="imgError(this)">
+          <div class="collection-overlay">
+            <h3>Premium kolleksiya</h3>
+            <p>12 ta mahsulot</p>
+            <a href="#products" class="btn btn-outline">Ko'rish →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=800&q=85" alt="ESSENCE do'koni" loading="lazy" referrerpolicy="no-referrer" onerror="imgError(this)">
+        <div class="about-badge">
+          <span class="badge-num">10+</span>
+          <span class="badge-text">yillik tajriba</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <span class="section-tag">Biz haqimizda</span>
+        <h2>ESSENCE — hidlar san'ati</h2>
+        <p>2014-yildan beri biz dunyoning eng nufuzli parfumeriya brendlarini O'zbekistonga yetkazib kelmoqdamiz. Har bir flakon — bu sifat, hashamat va ishonch.</p>
+        <ul class="about-list">
+          <li>50+ xalqaro brendlar</li>
+          <li>10 000+ mamnun mijozlar</li>
+          <li>Professional maslahatchilar</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Bog'lanish</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter" id="contact">
+    <div class="container">
+      <div class="newsletter-box">
+        <div class="newsletter-text">
+          <h2>Yangiliklardan xabardor bo'ling</h2>
+          <p>Yangi mahsulotlar va maxsus chegirmalar haqida birinchi bo'lib bilib oling</p>
+        </div>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Email manzilingiz" required>
+          <button type="submit" class="btn btn-primary">Obuna bo'lish</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon">✦</span>
+            <span class="logo-text">ESSENCE</span>
+          </a>
+          <p>Premium parfumeriya — sizning shaxsiyatingizni ifodalovchi eng noyob hidlar.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Telegram">TG</a>
+            <a href="#" aria-label="Facebook">FB</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Do'kon</h4>
+          <ul>
+            <li><a href="#products">Mahsulotlar</a></li>
+            <li><a href="#collections">Kolleksiyalar</a></li>
+            <li><a href="#">Yangi kelganlar</a></li>
+            <li><a href="#">Chegirmalar</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Yordam</h4>
+          <ul>
+            <li><a href="#">Yetkazib berish</a></li>
+            <li><a href="#">Qaytarish</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Aloqa</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Aloqa</h4>
+          <ul>
+            <li>📍 Toshkent, Chilonzor</li>
+            <li>📞 +998 90 123 45 67</li>
+            <li>✉ info@essence.uz</li>
+            <li>🕐 Dush-Juma: 9:00 - 20:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2014 ESSENCE. Barcha huquqlar himoyalangan.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Maxfiylik siyosati</a>
+          <a href="#">Foydalanish shartlari</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Modal -->
+  <div class="cart-modal" id="cartModal">
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-panel">
+      <div class="cart-header">
+        <h3>Savat <span id="cartItemsCount">(0)</span></h3>
+        <button class="close-btn" id="closeCart">✕</button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <p class="cart-empty">Savat bo'sh</p>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Jami:</span>
+          <span id="cartTotal">0 so'm</span>
+        </div>
+        <button class="btn btn-primary btn-full" id="checkoutBtn">Buyurtma berish</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Auth Modal (Kirish / Ro'yxatdan o'tish) -->
+  <div class="auth-modal" id="authModal">
+    <div class="auth-overlay" id="authOverlay"></div>
+    <div class="auth-panel">
+      <button class="close-btn auth-close" id="closeAuth" aria-label="Yopish">✕</button>
+
+      <!-- Logged-in view -->
+      <div class="auth-account hidden" id="authAccountView">
+        <div class="auth-account-avatar" id="authAccountAvatar">A</div>
+        <h3 id="authAccountName">Foydalanuvchi</h3>
+        <p id="authAccountEmail">email@misol.com</p>
+        <button class="btn btn-outline btn-full auth-logout" id="logoutBtn">Chiqish</button>
+      </div>
+
+      <!-- Login / Register view -->
+      <div id="authFormsView">
+        <div class="auth-header">
+          <span class="logo-icon">✦</span>
+          <h3>Xush kelibsiz</h3>
+          <p>Hisobingizga kiring yoki yangi hisob yarating</p>
+        </div>
+
+        <div class="auth-tabs">
+          <button class="auth-tab" data-tab="login">Kirish</button>
+          <button class="auth-tab active" data-tab="register">Ro'yxatdan o'tish</button>
+        </div>
+
+        <form class="auth-form hidden" id="loginForm" novalidate>
+          <div class="form-group">
+            <label for="loginEmail">Email</label>
+            <input type="email" id="loginEmail" placeholder="email@misol.com" required>
+          </div>
+          <div class="form-group">
+            <label for="loginPassword">Parol</label>
+            <input type="password" id="loginPassword" placeholder="••••••••" required>
+          </div>
+          <p class="auth-error" id="loginError"></p>
+          <button type="submit" class="btn btn-primary btn-full">Kirish</button>
+        </form>
+
+        <form class="auth-form" id="registerForm" novalidate>
+          <div class="form-group">
+            <label for="regName">Ism Familiya</label>
+            <input type="text" id="regName" placeholder="Ism Familiya" required>
+          </div>
+          <div class="form-group">
+            <label for="regEmail">Email</label>
+            <input type="email" id="regEmail" placeholder="email@misol.com" required>
+          </div>
+          <div class="form-group">
+            <label for="regPhone">Telefon raqami</label>
+            <input type="tel" id="regPhone" placeholder="+998 90 123 45 67">
+          </div>
+          <div class="form-group">
+            <label for="regPassword">Parol</label>
+            <input type="password" id="regPassword" placeholder="Kamida 6 ta belgi" minlength="6" required>
+          </div>
+          <div class="form-group">
+            <label for="regPasswordConfirm">Parolni tasdiqlang</label>
+            <input type="password" id="regPasswordConfirm" placeholder="••••••••" required>
+          </div>
+          <p class="auth-error" id="registerError"></p>
+          <button type="submit" class="btn btn-primary btn-full">Ro'yxatdan o'tish</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast">
+    <span class="toast-icon">✓</span>
+    <span class="toast-msg" id="toastMsg">Mahsulot savatga qo'shildi!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
